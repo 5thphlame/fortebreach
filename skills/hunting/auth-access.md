@@ -6,7 +6,7 @@
 
 ## Preconditions
 - `/scope` done
-- Two authorized test accounts (low-priv + higher-priv) — **required** for
+- Two authorized test accounts (low-priv + higher-priv) — required for
   IDOR/access-control testing
 - Confirmed authorization to test authentication endpoints
 
@@ -25,10 +25,10 @@
 2. Log in as User A. Capture request for an object.
 3. Log in as User B (authorized). Replay the same request.
 4. Compare access.
-5. **Never test against real user accounts** — only your authorized test accounts.
+5. Never test against real user accounts — only your authorized test accounts.
 6. Record horizontal (same-priv) and vertical (higher-priv) findings.
 
-**Probes:**
+Probes:
 - Sequential IDs (1, 2, 3)
 - UUID harvesting from public sources
 - GraphQL node IDs
@@ -42,7 +42,7 @@
 5. Claim tampering — `sub`, `role`, `email`.
 6. Expiry / replay — does a revoked token still work?
 
-**Never modify tokens for real users.** Use test accounts only.
+Never modify tokens for real users. Use test accounts only.
 
 ### Step 4 — OAuth / OIDC
 1. Map flows (authorization code, implicit, PKCE).
@@ -54,8 +54,8 @@
 6. Scope escalation — request broader scopes.
 
 ### Step 5 — Privilege escalation
-- **Horizontal** — access another user's data
-- **Vertical** — gain higher privileges (admin, role change)
+- Horizontal — access another user's data
+- Vertical — gain higher privileges (admin, role change)
 - Test with authorized low-priv account → target higher-priv function
 - Check role parameters, headers (`X-User-Role`), GraphQL mutations
 

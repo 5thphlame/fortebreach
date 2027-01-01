@@ -28,12 +28,12 @@
 
 ### Step 3 — Probe each vector
 For each vector, one class at a time:
-1. **Confirm the vector reaches a backend** — baseline request, note response.
-2. **Send detection probe** from `payloads/<class>.md`.
-3. **Log the payload BEFORE reading the response** (Rule 4).
-4. **Compare** — status, length, timing, error text.
-5. **Escalate** — if differential, send confirmation probes.
-6. **Capture evidence** — full request + response, save to `findings.md`.
+1. Confirm the vector reaches a backend — baseline request, note response.
+2. Send detection probe from `payloads/<class>.md`.
+3. Log the payload BEFORE reading the response (Rule 4).
+4. Compare — status, length, timing, error text.
+5. Escalate — if differential, send confirmation probes.
+6. Capture evidence — full request + response, save to `findings.md`.
 
 ### Step 4 — Per-class quick reference
 | Class | First probe | Confirm with |
