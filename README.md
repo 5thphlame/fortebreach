@@ -9,6 +9,7 @@ bug bounty, and MITRE ATT&CK red/blue team work.
 - **Change log:** [CHANGELOG.md](./CHANGELOG.md)
 - **Roadmap:** [ROADMAP.md](./ROADMAP.md)
 - **Provenance:** [PROVENANCE.md](./PROVENANCE.md)
+- **Quick references:** [docs/](./docs/)
 - **How to use:** [How to use](#how-to-use)
 
 > ⚠️ **Authorized testing only.** Use this repo exclusively against systems
