@@ -1,6 +1,6 @@
 # OWASP WSTG Quick Reference
 
-Condensed from OWASP WSTG v4.2. Use alongside `engagements/<target>/coverage.md`.
+Condensed from OWASP WSTG v4.2. Use with `engagements/<target>/coverage.md`.
 
 ## WSTG-INFO — Information Gathering
 - WSTG-INFO-01 Search engine discovery

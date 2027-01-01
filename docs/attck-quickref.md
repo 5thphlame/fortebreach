@@ -1,10 +1,9 @@
 # MITRE ATT&CK Quick Reference
 
-Condensed Enterprise tactics. For technique details see
-https://attack.mitre.org.
+Condensed Enterprise tactics. Technique details: https://attack.mitre.org.
 
 ## 14 Enterprise Tactics
-| # | Tactic | ID | What it covers |
+| # | Tactic | ID | Covers |
 |---|---|---|---|
 | 1 | Reconnaissance | TA0043 | Pre-attack info gathering |
 | 2 | Resource Development | TA0042 | Infrastructure, tooling |
@@ -14,14 +13,14 @@ https://attack.mitre.org.
 | 6 | Privilege Escalation | TA0004 | Gain higher privs |
 | 7 | Defense Evasion | TA0005 | Avoid detection |
 | 8 | Credential Access | TA0006 | Steal credentials |
-| 9 | Discovery | TA0007 | Map the environment |
+| 9 | Discovery | TA0007 | Map environment |
 | 10 | Lateral Movement | TA0008 | Move within network |
-| 11 | Collection | TA0009 | Gather data of interest |
+| 11 | Collection | TA0009 | Gather data |
 | 12 | Command and Control | TA0011 | C2 channel |
 | 13 | Exfiltration | TA0010 | Steal data |
 | 14 | Impact | TA0040 | Disrupt / destroy |
 
-## Techniques commonly seen in web-app pentests
+## Web-relevant techniques
 | ID | Technique |
 |---|---|
 | T1595 | Active Scanning |
@@ -34,12 +33,6 @@ https://attack.mitre.org.
 | T1110 | Brute Force |
 | T1539 | Steal Web Session Cookie |
 
-## Mapping findings → techniques
-1. What did the attacker do? (action)
-2. What is the technique category? (T-ID)
-3. What tactic does it belong to? (TA-ID)
-4. What's the detection signal? (for blue team)
-
 ## Navigator layer format
 ```json
 {
@@ -50,9 +43,9 @@ https://attack.mitre.org.
     { "techniqueID": "T1190", "score": 1, "comment": "SQLi in /api/users" }
   ]
 }
-Import into https://mitre-attack.github.io/attack-navigator/
+Import: https://mitre-attack.github.io/attack-navigator/
 
-Detection coverage — questions to ask
+Detection coverage questions
 Does a rule exist for this technique?
 
 What's the false-positive rate?
