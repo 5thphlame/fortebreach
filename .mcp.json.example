@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "burp": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-burp"],
+      "env": { "BURP_MCP_URL": "http://127.0.0.1:9876" }
+    }
+  }
+}
